@@ -1,28 +1,38 @@
-# Connect-Four-Game
-Connect Four game with AI and Two Player modes
+# Connect Four AI Assignment
 
-# Connect Four Game
+**Course:** Artificial Intelligence (CSE 4383)
 
-This project is developed using Python and Tkinter.
+## Project Overview
+This project implements a Connect Four game using Python and Tkinter. It includes Human vs AI and Two Player modes.
 
 ## Game Versions
 
 ### 1. AI Version
-- Human vs AI
+- Human vs AI gameplay
 - Minimax Algorithm
 - Alpha-Beta Pruning
-- Heuristic Evaluation
+- Four heuristic functions
 
 ### 2. Two Player Version
-- Player 1 vs Player 2
-- Red and Yellow Coins
-- Win Detection
-- Coin Drop Animation
+- Human vs Human gameplay
+- Interactive Tkinter GUI
+
+## AI Performance Evaluation
+- AI vs AI simulation
+- 100 games for each heuristic
+- Results saved in CSV format
+
+## Project Structure
+- `AI_Version/` – AI game and simulation code
+- `Two_Player_Version/` – Two-player game
+- `results/` – Simulation results
 
 ## Technologies
-- Python
+- Python 3
 - Tkinter
+- Minimax
+- Alpha-Beta Pruning
 
-## How to Run
+## Team Project
+Developed as part of the Artificial Intelligence course assignment at IUBAT.
 
-python3 main.py

@@ -33,7 +33,7 @@ Open Terminal or Command Prompt inside the `ConnectFour_AI_Assignment` folder.
 
 ### 1. Run AI Game
 
-**Mac / Linux:**
+**Mac 
 ```bash
 python3 AI_Version/main.py
 ```
@@ -45,7 +45,7 @@ python AI_Version/main.py
 
 ### 2. Run Two Player Game
 
-**Mac / Linux:**
+**Mac 
 ```bash
 python3 Two_Player_Version/main.py
 ```
@@ -57,7 +57,7 @@ python Two_Player_Version/main.py
 
 ### 3. Run AI vs AI Simulation
 
-**Mac / Linux:**
+**Mac 
 ```bash
 python3 AI_Version/ai_vs_ai.py
 ```

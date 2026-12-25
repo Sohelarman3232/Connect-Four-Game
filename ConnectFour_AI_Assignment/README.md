@@ -89,7 +89,6 @@ This assignment was completed as a group project by the following three members:
 | 2 | MD MIRAJOL ISLAM SIAM | 23103029 |
 | 3 | MD MOSTOFA FAHIM ABRAR | 23103046 |
 
-## Team Collaboration
 
 ## Team Collaboration
 
@@ -97,12 +96,6 @@ This project was developed collaboratively by all three team members. We discuss
 
 All team members participated in the development and improvement of the project.
 
-### Team Members
-
-1. **MD SOHEL MIAH** — 23103013
-2. **MD MIRAJOL ISLAM SIAM** — 23103029
-3. **MD MOSTOFA FAHIM ABRAR** — 23103046
-## Course Information
 
 **University:** International University of Business Agriculture and Technology (IUBAT)  
 **Department:** Computer Science and Engineering  

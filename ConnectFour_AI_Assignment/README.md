@@ -1,8 +1,14 @@
 # Connect Four AI Assignment
 
-**Course:** CSE 4383 – Artificial Intelligence  
+**Course:** CSE 4383 – Artificial Intelligence and Expert Systems  
 **Language:** Python 3  
 **GUI:** Tkinter
+
+## Project Overview
+
+This is our group assignment for CSE 4383. We developed a Connect Four game using Python and Tkinter. The project includes different playing modes and an AI opponent that uses search algorithms to make decisions.
+
+As a team, we worked on the game implementation, AI features, testing, and simulation results.
 
 ## Project Features
 - Human vs AI
@@ -26,19 +32,17 @@ First, install Python 3.
 Open Terminal inside the `ConnectFour_AI_Assignment` folder.
 
 **Run AI Game:**
-```bash
 python3 AI_Version/main.py
-```
 
 **Run Two Player Game:**
-```bash
+
 python3 Two_Player_Version/main.py
-```
+
 
 **Run AI vs AI Simulation:**
-```bash
+
 python3 AI_Version/ai_vs_ai.py
-```
+
 
 ## Requirements
 No external Python packages are required. The project uses Python's built-in Tkinter library.
@@ -46,5 +50,28 @@ No external Python packages are required. The project uses Python's built-in Tki
 ## Results
 Simulation results are available in `results/results.csv`.
 
-## Team Project
-This repository contains the source code and results of our Connect Four AI assignment.
+## Team Members
+
+This assignment was completed as a group project by the following three members:
+
+No.  Name  Student ID 
+ 1 MD SOHEL MIAH ,23103013 
+ 2 MD MIRAJOL ISLAM SIAM, 23103029 
+ 3 MD MOSTOFA FAHIM ABRAR , 23103046 
+
+## Team Collaboration
+
+We worked together throughout the project. Our work included developing the game, implementing AI algorithms, designing heuristic functions, running simulations, checking the results, and preparing the project files.
+
+All three members contributed to the group assignment and its development.
+
+## Course Information
+
+**University:** International University of Business Agriculture and Technology (IUBAT)  
+**Department:** Computer Science and Engineering  
+**Course:** CSE 4383 – Artificial Intelligence and Expert Systems  
+**Semester:** Fall 2026
+
+---
+
+**This project was developed as a group assignment for CSE 4383 at IUBAT.**

@@ -11,7 +11,9 @@ import subprocess
 
 ROWS = 6
 COLS = 7
-WINDOW_DEPTH = 4
+
+WINDOW_DEPTH = 2
+
 HUMAN = 1
 AI = 2
 EMPTY = 0
@@ -483,6 +485,49 @@ status_label = tk.Label(
 )
 
 status_label.pack(pady=5)
+
+# AI Difficulty Selection aikhakhane amra game mode kaj korchi
+
+difficulty_label = tk.Label(
+    top_frame,
+    text="Select AI Difficulty",
+    font=("Arial", 12, "bold"),
+    bg=BG_COLOR,
+    fg=WHITE
+)
+
+difficulty_label.pack(pady=5)
+
+difficulty_var = tk.StringVar(value="Medium")
+
+def change_difficulty(value):
+
+    global WINDOW_DEPTH
+
+    if value == "Easy":
+        WINDOW_DEPTH = 1
+
+    elif value == "Medium":
+        WINDOW_DEPTH = 2
+
+    elif value == "Hard":
+        WINDOW_DEPTH = 4
+
+    status_label.config(
+        text=f"AI Difficulty: {value}"
+    )
+
+difficulty_menu = tk.OptionMenu(
+    top_frame,
+    difficulty_var,
+    "Easy",
+    "Medium",
+    "Hard",
+    command=change_difficulty
+)
+
+difficulty_menu.pack(pady=5)
+
 # Heuristic select korar option
 heuristic_label = tk.Label(
     top_frame,

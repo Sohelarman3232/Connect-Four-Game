@@ -32,17 +32,19 @@ First, install Python 3.
 Open Terminal inside the `ConnectFour_AI_Assignment` folder.
 
 **Run AI Game:**
+```bash
 python3 AI_Version/main.py
+```
 
 **Run Two Player Game:**
-
+```bash
 python3 Two_Player_Version/main.py
-
+```
 
 **Run AI vs AI Simulation:**
-
+```bash
 python3 AI_Version/ai_vs_ai.py
-
+```
 
 ## Requirements
 No external Python packages are required. The project uses Python's built-in Tkinter library.
@@ -54,10 +56,11 @@ Simulation results are available in `results/results.csv`.
 
 This assignment was completed as a group project by the following three members:
 
-No.  Name  Student ID 
- 1 MD SOHEL MIAH ,23103013 
- 2 MD MIRAJOL ISLAM SIAM, 23103029 
- 3 MD MOSTOFA FAHIM ABRAR , 23103046 
+| No. | Name | Student ID |
+|---|---|---|
+| 1 | MD SOHEL MIAH | 23103013 |
+| 2 | MD MIRAJOL ISLAM SIAM | 23103029 |
+| 3 | MD MOSTOFA FAHIM ABRAR | 23103046 |
 
 ## Team Collaboration
 

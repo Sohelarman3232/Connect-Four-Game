@@ -30,23 +30,6 @@ root.minsize(700, 600)
 root.configure(bg=BG_COLOR)
 
 
-# F11 diye full screen on/off hobe
-def toggle_fullscreen(event=None):
-    root.attributes(
-        "-fullscreen",
-        not root.attributes("-fullscreen")
-    )
-
-
-# Escape diye full screen theke ber hobe
-def exit_fullscreen(event=None):
-    root.attributes("-fullscreen", False)
-
-
-root.bind("<F11>", toggle_fullscreen)
-root.bind("<Escape>", exit_fullscreen)
-
-
 
 # SOUND FUNCTION
 

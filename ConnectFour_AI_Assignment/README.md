@@ -27,24 +27,51 @@ As a team, we worked on the game implementation, AI features, testing, and simul
 
 ## How to Run
 
-First, install Python 3.
+First, install Python 3 on your computer.
 
-Open Terminal inside the `ConnectFour_AI_Assignment` folder.
+Open Terminal or Command Prompt inside the `ConnectFour_AI_Assignment` folder.
 
-**Run AI Game:**
+### 1. Run AI Game
+
+**Mac / Linux:**
 ```bash
 python3 AI_Version/main.py
 ```
 
-**Run Two Player Game:**
+**Windows:**
+```bash
+python AI_Version/main.py
+```
+
+### 2. Run Two Player Game
+
+**Mac / Linux:**
 ```bash
 python3 Two_Player_Version/main.py
 ```
 
-**Run AI vs AI Simulation:**
+**Windows:**
+```bash
+python Two_Player_Version/main.py
+```
+
+### 3. Run AI vs AI Simulation
+
+**Mac / Linux:**
 ```bash
 python3 AI_Version/ai_vs_ai.py
 ```
+
+**Windows:**
+```bash
+python AI_Version/ai_vs_ai.py
+```
+
+## Requirements
+
+- Python 3
+- Tkinter (included with most standard Python installations)
+- No external Python packages are required.
 
 ## Requirements
 No external Python packages are required. The project uses Python's built-in Tkinter library.

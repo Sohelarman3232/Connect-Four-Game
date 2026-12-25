@@ -38,23 +38,6 @@ root.minsize(700, 600)
 root.configure(bg=BG_COLOR)
 
 
-# Full screen on korar jonno F11
-def toggle_fullscreen(event=None):
-    root.attributes(
-        "-fullscreen",
-        not root.attributes("-fullscreen")
-    )
-
-
-# Full screen theke ber howar jonno Escape
-def exit_fullscreen(event=None):
-    root.attributes("-fullscreen", False)
-
-
-root.bind("<F11>", toggle_fullscreen)
-root.bind("<Escape>", exit_fullscreen)
-
-
 # SOUND FUNCTION
 
 

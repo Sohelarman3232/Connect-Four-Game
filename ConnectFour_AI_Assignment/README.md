@@ -91,10 +91,17 @@ This assignment was completed as a group project by the following three members:
 
 ## Team Collaboration
 
-We worked together throughout the project. Our work included developing the game, implementing AI algorithms, designing heuristic functions, running simulations, checking the results, and preparing the project files.
+## Team Collaboration
 
-All three members contributed to the group assignment and its development.
+This project was developed collaboratively by all three team members. We discussed the project ideas, worked together on the game implementation, tested the AI algorithms, fixed errors, and analyzed the simulation results.
 
+All team members participated in the development and improvement of the project.
+
+### Team Members
+
+1. **MD SOHEL MIAH** — 23103013
+2. **MD MIRAJOL ISLAM SIAM** — 23103029
+3. **MD MOSTOFA FAHIM ABRAR** — 23103046
 ## Course Information
 
 **University:** International University of Business Agriculture and Technology (IUBAT)  
